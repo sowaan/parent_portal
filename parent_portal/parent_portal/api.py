@@ -150,7 +150,7 @@ def get_fee_collection_print_url(name):
     query = urlencode({
         "doctype": "Fee Collections",
         "name": name,
-        "format": "Zatca Print",
+        "format": "V3",
         "no_letterhead": 0,
         "key": key,
     })
